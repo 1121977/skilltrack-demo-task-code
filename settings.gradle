@@ -1,3 +1,4 @@
+/*
 // for usage on SberCode platform. Remove this section for local usage.
 pluginManagement {
     plugins {
@@ -10,6 +11,7 @@ pluginManagement {
         }
     }
 }
+*/
 
 rootProject.name = 'SberCodeTestTask'
 

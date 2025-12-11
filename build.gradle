@@ -5,13 +5,14 @@ plugins {
 group = 'ru.securecodereview'
 version = '1.0-SNAPSHOT'
 
-/*
 //  for local usage
 repositories {
     mavenCentral()
 }
-*/
 
+
+
+/*
 // for usage on SberCode
 repositories {
     maven {
@@ -19,6 +20,7 @@ repositories {
         url = "http://nexus:8081/repository/maven-public/"
     }
 }
+*/
 
 dependencies {
     implementation group: 'ch.qos.logback', name: 'logback-classic', version: '1.5.17'
@@ -33,16 +35,15 @@ dependencies {
 
 }
 
-/*
 //for local usage
 test {
     useJUnitPlatform()
 }
-*/
 
+/*
 // for usage on SberCode
 test {
     useJUnitPlatform()
     environment "DOCKER_HOST", "unix:///run/podman/podman.sock"
     environment "TESTCONTAINERS_RYUK_DISABLED", "true"
-}
+}*/
