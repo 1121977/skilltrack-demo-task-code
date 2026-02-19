@@ -33,10 +33,10 @@ public class ClientDaoJdbc implements ClientDao {
     @Override
     public List<Client> findByName(String name) {
         List<Client> resultList = new ArrayList<>();
-        StringBuilder sqlCommand = new StringBuilder("select id, name from client where name = ").append('\'' + name + '\'');
         try (Connection connection = dataSource.getConnection()) {
 //            PreparedStatement preparedStatement = connection.prepareStatement("select id, name from client where name = ?");
 //            preparedStatement.setString(1, name);
+            StringBuilder sqlCommand = new StringBuilder("select id, name from client where name = ").append('\'' + name + '\'');
             PreparedStatement preparedStatement = connection.prepareStatement(sqlCommand.toString());
             ResultSet resultSet = preparedStatement.executeQuery();
             while (resultSet.next()){

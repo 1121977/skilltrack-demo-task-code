@@ -23,16 +23,13 @@ repositories {
 */
 
 dependencies {
-    implementation group: 'ch.qos.logback', name: 'logback-classic', version: '1.5.17'
-    implementation group: 'org.flywaydb', name: 'flyway-core', version: '11.3.4'
-    implementation group: 'org.postgresql', name: 'postgresql', version: '42.7.5'
-    runtimeOnly group: 'org.flywaydb', name: 'flyway-database-postgresql', version: '11.3.4'
+    implementation group: 'org.flywaydb', name: 'flyway-core', version: '12.0.1'
+//    runtimeOnly group: 'org.flywaydb', name: 'flyway-database-postgresql', version: '12.0.1'
 
-    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation platform('org.junit:junit-bom:6.0.3')
     testImplementation 'org.junit.jupiter:junit-jupiter'
-    testImplementation 'org.testcontainers:junit-jupiter:1.20.6'
-    testImplementation 'org.testcontainers:postgresql:1.20.6'
-
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    testImplementation 'com.h2database:h2:2.4.240'
 }
 
 //for local usage
