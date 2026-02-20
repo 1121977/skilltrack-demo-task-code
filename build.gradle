@@ -5,14 +5,15 @@ plugins {
 group = 'ru.securecodereview'
 version = '1.0-SNAPSHOT'
 
+/*
 //  for local usage
 repositories {
     mavenCentral()
 }
+*/
 
 
 
-/*
 // for usage on SberCode
 repositories {
     maven {
@@ -20,7 +21,6 @@ repositories {
         url = "http://nexus:8081/repository/maven-public/"
     }
 }
-*/
 
 dependencies {
     implementation group: 'org.flywaydb', name: 'flyway-core', version: '12.0.1'
